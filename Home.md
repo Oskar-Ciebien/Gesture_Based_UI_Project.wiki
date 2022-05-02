@@ -14,6 +14,12 @@
 
 <br>
 
+## About the Project
+
+This project is a 3D Breakout game created in Unity. It uses Vuforia Engine's Augmented Reality for enhanced gameplay experience.
+
+<br>
+
 ## Need help?
 
 Feel free to get in contact with any of the developers of this game. We are here to help and would certainly love to hear your feedback on the game.
