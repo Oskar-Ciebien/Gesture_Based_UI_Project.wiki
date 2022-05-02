@@ -26,6 +26,12 @@ After installation, you can head to the [how to connect](#how-to-connect) sectio
 
 ## Unity Editor - PC
 
+To load this game in the Unity Editor, you firstly need to clone this [repository](https://github.com/Oskar-Ciebien/Gesture_Based_UI_Project).
+
+Open Unity Hub and open the [Gesture AR Project](https://github.com/Oskar-Ciebien/Gesture_Based_UI_Project/tree/main/Gesture%20AR%20Project) folder as a new project in Unity Hub.
+
+Wait for everything to load up properly.
+
 <br>
 
 ## Unity Editor - Connected Android Mobile Device
