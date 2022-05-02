@@ -65,3 +65,9 @@ Read on [how to connect](#how-to-connect), to connect with the application succe
 ## How to Connect
 
 ---
+
+In order to connect successfully with Vuforia in the game.
+
+Make sure you have the [maze image](https://github.com/Oskar-Ciebien/Gesture_Based_UI_Project/blob/main/Maze.jpg) in front of your camera. You do not need to download it. Your device's camera will need to be able to see it to scan it.
+
+Afterwards, enjoy the game.
