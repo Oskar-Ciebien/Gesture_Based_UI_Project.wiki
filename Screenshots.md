@@ -1,4 +1,4 @@
-## Android View
+## Android and PC Views
 
 This game was developed with the Android platform in mind. However, the game can be ran on your PC with addition post processing effects. 
 
